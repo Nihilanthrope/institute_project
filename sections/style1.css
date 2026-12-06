@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    width: 100%;
+    height: 60px;
+    background: #f53682;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 700;
+    color: black;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.bag {
+    color: black;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.shop-btn {
+    background: black;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+}
+.Hero{
+    height: 740px;
+    width: 100%;
+    background-color: antiquewhite;
+}
