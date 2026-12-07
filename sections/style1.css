@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 .header {
     width: 100%;
     height: 60px;
@@ -52,8 +53,18 @@
     font-size: 17px;
     font-weight: 600;
 }
-.Hero{
+
+.Hero {
     height: 740px;
     width: 100%;
+    background-color: #f53682;
+    padding-top: 20px;
+}
+
+.main-page-hero-box {
+    height: 60%;
+    width: 95%;
     background-color: antiquewhite;
+    border-radius: 80px;
+    margin: auto;
 }
