@@ -73,13 +73,13 @@
 
 .main-page-dual {
     display: flex;
-    width: 95%;
+    width: 94%;
     height: 35%;
     margin: auto;
     border-radius: 80px;
-    background-color: aliceblue;
     gap: 20px;
     margin-top: 28px;
+    overflow: hidden;
 }
 
 .main-page-hero-one-side img {
@@ -91,5 +91,22 @@
     object-fit: cover;
     border-radius: 40px;
 }
-
-.main-page-dual img {}
+.sec-main-page{
+    height:820px;
+    width: 100%;
+    background-color: black;
+}
+.sec-main-heading h1{
+    text-align: center;
+    background-color: rgb(211, 235, 211);
+    padding-top: 25px;
+    font-size: 52px;
+    text-indent: 95px;
+}
+.sec-main p{
+    color: crimson;
+}
+.sec-main img{
+    border-color: beige;
+    border-radius: 20px;
+}
