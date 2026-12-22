@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-upper {
+    background-color: grey;
+    width: 100%;
+    height: 30px;
+}
+
+.header-mid {
+    background-color: whitesmoke;
+    width: 100%;
+    height: 120px;
+    display: flex;
+}
+
+.header-mid div {
+    width: 80%;
+    margin: 10px;
+}
+
+.header-upper span{
+    width: 80%;
+    margin: 10px;
+}
+
+.header-bottom {
+    display: flex;
+    background-color: #565656;
+    text-indent: 10px;
+    list-style: none;
+    height: 60px;
+}
+
+a {
+    text-decoration: none;
+    color: aliceblue;
+    letter-spacing: 2px;
+}
