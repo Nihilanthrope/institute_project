@@ -91,22 +91,42 @@
     object-fit: cover;
     border-radius: 40px;
 }
-.sec-main-page{
-    height:820px;
+
+.sec-main-page {
+    height: 820px;
     width: 100%;
     background-color: black;
 }
-.sec-main-heading h1{
+
+.sec-main-heading h1 {
     text-align: center;
     background-color: rgb(211, 235, 211);
     padding-top: 25px;
     font-size: 52px;
     text-indent: 95px;
 }
-.sec-main p{
+
+.sec-main p {
     color: crimson;
 }
-.sec-main img{
+
+.sec-main img {
     border-color: beige;
     border-radius: 20px;
+}
+
+.main-footer {
+    width: 100%;
+    height: 280px;
+    background-color: black;
+}
+
+.footer-main {
+    height: 80%;
+    width: 95%;
+    margin: auto;
+}
+.footer-heading{
+
+    
 }
