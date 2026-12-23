@@ -5,38 +5,74 @@
 }
 
 .header-upper {
-    background-color: grey;
+    background-color: #eeeeee;
     width: 100%;
-    height: 30px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    color: #555555;
+    font-size: 12px;
 }
 
+.header-upper span {
+    margin-right: 18px;
+}
+
+
 .header-mid {
-    background-color: whitesmoke;
+    background-color: white;
     width: 100%;
-    height: 120px;
+    height: 105px;
     display: flex;
+    align-items: center;
+    padding-left: 7%;
+    padding-right: 7%;
 }
 
 .header-mid div {
-    width: 80%;
     margin: 10px;
+    height: 45px;
+    display: flex;
+    align-items: center;
 }
 
-.header-upper span{
-    width: 80%;
-    margin: 10px;
+
+.header-mid-box{
+    width: 48%;
+    background-color: white;
+    border: 1px solid;
+}
+
+
+.header-mid img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
 }
 
 .header-bottom {
     display: flex;
-    background-color: #565656;
-    text-indent: 10px;
+    align-items: center;
+    background-color: #4b4b4b;
     list-style: none;
-    height: 60px;
+    height: 45px;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+
+.header-bottom li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 17px;
+    padding-right: 17px;
 }
 
 a {
     text-decoration: none;
-    color: aliceblue;
-    letter-spacing: 2px;
+    color: #eeeeee;
+    letter-spacing: 1px;
+    font-size: 12px;
 }
